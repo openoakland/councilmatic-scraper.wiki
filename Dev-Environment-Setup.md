@@ -1,4 +1,6 @@
-1) User virtualenv
+These are all documents I used while getting the scraper environment setup. They are not necessarily in order.
+
+1) Use virtualenv
 
 http://docs.python-guide.org/en/latest/dev/virtualenvs/
 

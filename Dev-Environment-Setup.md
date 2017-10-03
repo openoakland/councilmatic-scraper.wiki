@@ -24,6 +24,10 @@ http://www.kyngchaos.com/software/frameworks
 
 https://www.alextomkins.com/2017/08/fixing-gdal-geos-django-macos/
 
+* Add DATABASE_URL to your env
+
+I added `export DATABASE_URL=postgresql:///opencivicdata` to my ~/.bash_profile so it is always set.
+
 * Create scrapers
 
 http://docs.opencivicdata.org/en/latest/scrape/new.html

@@ -1,4 +1,4 @@
-These are all documents I used while getting the scraper environment setup. They are not necessarily in order.
+The documents listed below may be useful during the setup or troubleshooting the setup of the repo:
 
 * Use virtualenv
 

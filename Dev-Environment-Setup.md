@@ -20,6 +20,10 @@ https://stackoverflow.com/questions/18643998/geodjango-geosexception-error
 
 http://www.kyngchaos.com/software/frameworks
 
+* Install GDAL on Windows
+
+https://sandbox.idre.ucla.edu/sandbox/tutorials/installing-gdal-for-windows
+
 * I also had to use this doc to fix my GDAL install
 
 https://www.alextomkins.com/2017/08/fixing-gdal-geos-django-macos/
